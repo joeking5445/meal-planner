@@ -1,0 +1,971 @@
+{
+ "crispy-chicken-parm": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "2",
+    "name": "Chicken breasts",
+    "note": "large, butterflied and halved",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "2½ cups",
+    "name": "Hard goat cheese",
+    "note": "grated, or any cheese you like",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Pasta, grains and bread",
+    "amt": "1½ cups",
+    "name": "Almond flour crackers",
+    "note": "or seeded crackers, or about 1 cup almond flour or gluten-free breadcrumbs",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "1",
+    "name": "Eggs",
+    "note": "large",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "1 to 2 cups",
+    "name": "Marinara sauce",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "¼ cup",
+    "name": "Fresh parsley",
+    "note": "chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tbsp",
+    "name": "Ground flaxseed",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ cup",
+    "name": "Avocado oil",
+    "note": "or extra-virgin olive oil",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Dried oregano",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "½ tsp",
+    "name": "Kosher salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "Crispy Chicken Parm",
+  "note": "",
+  "photo": "img/chicken-parm.jpg",
+  "serves": "4",
+  "source": "Rachael's Good Eats",
+  "steps": [
+   "Heat the oven to 400°F.",
+   "Pulse ¼ cup of the cheese with the crackers, flaxseed, oregano and salt until very fine. Tip into a shallow bowl.",
+   "Beat the egg in a second bowl. Dip each chicken piece in egg, then press into the crumbs on both sides.",
+   "Fry in the oil on medium-high, two or three at a time, 3 to 4 minutes a side until deep golden. Move to a 14 × 10-inch baking dish.",
+   "Top with marinara and the rest of the cheese. Bake 10 minutes, then broil 2 minutes. Check that the chicken has reached 165°F.",
+   "Finish with parsley."
+  ],
+  "tags": [
+   "chicken",
+   "italian"
+  ]
+ },
+ "enchilada-skillet": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "1 lb",
+    "name": "Ground chicken",
+    "note": "or ground turkey",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "2 cups",
+    "name": "Zucchini",
+    "note": "chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Red bell pepper",
+    "note": "large, diced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "½ cup",
+    "name": "Red onion",
+    "note": "diced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1 tsp",
+    "name": "Garlic",
+    "note": "minced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "½ cup",
+    "name": "Fresh cilantro",
+    "note": "chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "¼ cup",
+    "name": "Scallions",
+    "note": "chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Avocado",
+    "note": "sliced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "1 jar",
+    "name": "Enchilada sauce",
+    "note": "15 oz",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "½ cup",
+    "name": "Hard goat cheese",
+    "note": "shredded, or your favorite cheese",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Pasta, grains and bread",
+    "amt": "4",
+    "name": "Tortillas",
+    "note": "6-inch, cut into strips",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tbsp",
+    "name": "Avocado oil",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ tsp",
+    "name": "Ground cumin",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ tsp",
+    "name": "Chili powder",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ tsp",
+    "name": "Paprika",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Red chili flakes",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Sea salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Black pepper",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "One-Pan Chicken Enchilada Skillet",
+  "note": "Works with whatever vegetables you have in the fridge.",
+  "photo": "img/enchilada.jpg",
+  "serves": "4",
+  "source": "Rachael's Good Eats",
+  "steps": [
+   "Heat the oil in a large skillet on medium. Cook onion and garlic 3 minutes.",
+   "Add the ground meat and break it up until browned, about 5 minutes.",
+   "Stir in zucchini, bell pepper, half the enchilada sauce, cumin, chili powder, paprika, salt and pepper. Cook several minutes until the peppers soften a little.",
+   "Add the rest of the sauce, ¼ cup cilantro, ¼ cup cheese and the tortilla strips. Cover and cook on medium-low 10 minutes.",
+   "Add the remaining cilantro, cheese and the scallions. Cover 1 minute until melted.",
+   "Top with avocado and chili flakes."
+  ],
+  "tags": [
+   "chicken",
+   "one-pan",
+   "mexican"
+  ]
+ },
+ "fettuccine-alfredo": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "1 lb",
+    "name": "Chicken breast cutlets",
+    "note": "thin, cut into strips",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Pasta, grains and bread",
+    "amt": "9 oz",
+    "name": "Fettuccine",
+    "note": "whole wheat",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "3 cups",
+    "name": "Broccoli florets",
+    "note": "small, about 8 oz",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1 tbsp",
+    "name": "Shallot",
+    "note": "minced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1 clove",
+    "name": "Garlic",
+    "note": "minced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1 tbsp",
+    "name": "Fresh parsley",
+    "note": "finely minced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "1 cup",
+    "name": "2% milk",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "2 tbsp",
+    "name": "⅓-less-fat cream cheese",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "1 tbsp",
+    "name": "Unsalted butter",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "⅓ cup",
+    "name": "Parmigiano-Reggiano",
+    "note": "freshly grated",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "¼ cup",
+    "name": "Pecorino Romano",
+    "note": "freshly grated, plus more to serve",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "5 oz",
+    "name": "Reduced-sodium chicken broth",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tbsp",
+    "name": "All-purpose flour",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Garlic salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tsp",
+    "name": "Kosher salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Black pepper",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Cooking spray",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "Fettuccine Alfredo with Chicken and Broccoli",
+  "note": "The photo cuts off partway through the pasta step, so the sauce steps are missing.",
+  "photo": "img/alfredo.jpg",
+  "serves": "5",
+  "source": "Skinnytaste cookbook",
+  "steps": [
+   "Spray a deep skillet and heat on high. Season the chicken with garlic salt and pepper.",
+   "Cook half the chicken 2 to 3 minutes a side until golden and cooked through. Repeat with the rest, set aside, and let the skillet cool.",
+   "Cook the pasta al dente in salted boiling water, adding the broccoli toward the end."
+  ],
+  "tags": [
+   "chicken",
+   "pasta",
+   "quick"
+  ]
+ },
+ "mongolian-beef": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "1 lb",
+    "name": "Sirloin steak",
+    "note": "trimmed, thinly sliced against the grain",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "4 cups",
+    "name": "Broccoli florets",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "4",
+    "name": "Scallions",
+    "note": "1-inch pieces, whites and greens separated",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1 tbsp",
+    "name": "Garlic",
+    "note": "minced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "½ tsp",
+    "name": "Fresh ginger",
+    "note": "minced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "1 tbsp",
+    "name": "Oyster sauce",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "3 tbsp + 2 tsp",
+    "name": "Reduced-sodium soy sauce",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "2 tsp",
+    "name": "Rice wine",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "4 tsp",
+    "name": "Sesame oil",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tsp",
+    "name": "Cornstarch",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tbsp",
+    "name": "Dark brown sugar",
+    "note": "packed",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ tsp",
+    "name": "Kosher salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "Mongolian Beef and Broccoli",
+  "note": "Serve with rice, which isn’t on the ingredient list. Use tamari and check the oyster sauce label to make it gluten-free.",
+  "photo": "img/mongolian.jpg",
+  "serves": "4",
+  "source": "Skinnytaste cookbook",
+  "steps": [
+   "Whisk cornstarch, 2 tsp soy sauce, rice wine and 1 tsp sesame oil. Salt the steak, coat it in the marinade and rest 30 minutes.",
+   "Boil the broccoli about 1 minute until bright green, then drain and rinse cold.",
+   "In a very hot wok, sear half the beef in 1 tsp oil, 30 seconds a side, until browned. Set aside and repeat with the rest and another 1 tsp oil.",
+   "Heat the last 1 tsp oil and cook scallion whites, garlic and ginger for 30 seconds.",
+   "Add broccoli, brown sugar, 3 tbsp soy sauce and oyster sauce; stir 30 seconds. Return the beef for 30 seconds.",
+   "Off the heat, stir in the scallion greens."
+  ],
+  "tags": [
+   "beef",
+   "quick",
+   "stir-fry"
+  ]
+ },
+ "orecchiette-sausage": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "14 oz",
+    "name": "Italian chicken sausage",
+    "note": "fresh, sweet or hot, casings removed",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Pasta, grains and bread",
+    "amt": "10 oz",
+    "name": "Orecchiette",
+    "note": "whole wheat, or brown rice pasta for gluten-free",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "6 cups",
+    "name": "Baby kale",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Red bell pepper",
+    "note": "chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Onion",
+    "note": "medium, chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "5 cloves",
+    "name": "Garlic",
+    "note": "chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "¼ cup",
+    "name": "Pecorino Romano",
+    "note": "grated, plus more to serve; optional",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ tsp",
+    "name": "Crushed red pepper flakes",
+    "note": "optional",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Olive oil",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2¾ tsp",
+    "name": "Kosher salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Black pepper",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "Orecchiette with Sausage, Baby Kale and Bell Pepper",
+  "note": "The recipe continues on the next page of the book, which wasn’t in the photo. The last step is missing.",
+  "photo": "img/orecchiette.jpg",
+  "serves": "5",
+  "source": "Skinnytaste cookbook, page 181",
+  "steps": [
+   "Bring a large pot of water with 2 tsp of the salt to a boil.",
+   "In a deep skillet on medium, cook onion, bell pepper and garlic in the olive oil with ¾ tsp salt and black pepper until soft, 4 to 5 minutes.",
+   "Add the sausage and break it up as it browns, 6 to 8 minutes.",
+   "Add the kale, cover 2 to 3 minutes, then uncover and cook until wilted, about 3 more.",
+   "Cook the pasta al dente. Save 1 cup of its water, then drain and add the pasta to the skillet with ⅓ cup of that water."
+  ],
+  "tags": [
+   "chicken",
+   "pasta",
+   "quick"
+  ]
+ },
+ "sausage-bake": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "4",
+    "name": "Chicken sausage",
+    "note": "precooked, any variety, sliced into ½-inch rounds",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "10",
+    "name": "Fingerling potatoes",
+    "note": "halved",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "2",
+    "name": "Carrots",
+    "note": "large, ¼-inch coins",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Parsnip",
+    "note": "large, ¼-inch coins",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Bell pepper",
+    "note": "medium, roughly chopped",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "¼ cup",
+    "name": "Fresh parsley",
+    "note": "chopped, to serve",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "",
+    "name": "Spinach or mixed greens",
+    "note": "optional, to serve",
+    "pantry": false,
+    "skip": true
+   },
+   {
+    "aisle": "Produce",
+    "amt": "1",
+    "name": "Avocado",
+    "note": "optional, to serve",
+    "pantry": false,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tbsp",
+    "name": "Avocado oil",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1½ tbsp",
+    "name": "Nutritional yeast",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tbsp",
+    "name": "Dried oregano",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tsp",
+    "name": "Onion powder",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "2 tsp",
+    "name": "Garlic powder",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Dried thyme",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Sea salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Black pepper",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Extra-virgin olive oil",
+    "note": "optional, to serve",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "One-Pan Chicken Sausage Bake",
+  "note": "",
+  "photo": "img/sausage-bake.jpg",
+  "serves": "2 to 4",
+  "source": "Rachael's Good Eats",
+  "steps": [
+   "Heat the oven to 400°F and line two sheet pans with parchment.",
+   "Toss everything except the parsley and serving extras in a large bowl.",
+   "Spread over both pans in one uncrowded layer. Bake 30 minutes, toss, then bake about 15 more until golden and a little charred.",
+   "Top with parsley. Serve as is, or over greens with avocado and olive oil."
+  ],
+  "tags": [
+   "chicken",
+   "sheet pan"
+  ]
+ },
+ "teriyaki-meatballs": {
+  "cooked": [],
+  "ings": [
+   {
+    "aisle": "Meat and seafood",
+    "amt": "2 lb",
+    "name": "Ground chicken",
+    "note": "or ground turkey or beef",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1½ cups",
+    "name": "Almond flour",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Dairy and eggs",
+    "amt": "2",
+    "name": "Eggs",
+    "note": "large",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "⅓ cup + 3",
+    "name": "Scallions",
+    "note": "⅓ cup chopped for the meatballs, 3 sliced for topping",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Produce",
+    "amt": "¼ cup",
+    "name": "Red onion",
+    "note": "finely diced",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "1 cup",
+    "name": "Teriyaki sauce",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "½ cup",
+    "name": "Unsweetened pineapple juice",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "¼ cup",
+    "name": "Coconut aminos",
+    "note": "",
+    "pantry": false,
+    "skip": false
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "1 tbsp",
+    "name": "Rice vinegar",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Sauces, cans and jars",
+    "amt": "1 tbsp",
+    "name": "Balsamic vinegar",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tbsp",
+    "name": "Toasted sesame oil",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tbsp",
+    "name": "Arrowroot starch",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tbsp",
+    "name": "Sesame seeds",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "1 tsp",
+    "name": "Ground ginger",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "¼ tsp",
+    "name": "Garlic powder",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Kosher salt",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   },
+   {
+    "aisle": "Spices, oils and baking",
+    "amt": "",
+    "name": "Black pepper",
+    "note": "",
+    "pantry": true,
+    "skip": true
+   }
+  ],
+  "name": "Teriyaki Meatballs",
+  "note": "Changed from the book: it says to cook the meatballs to 140°F, but the USDA safe minimum is 165°F for ground chicken or turkey (160°F for beef).",
+  "photo": "img/meatballs.jpg",
+  "serves": "4",
+  "source": "Rachael's Good Eats",
+  "steps": [
+   "Heat the oven to 400°F and line a baking sheet with parchment.",
+   "Mix the chicken, almond flour, eggs, chopped scallions, coconut aminos, red onion, both vinegars, sesame oil, ginger and garlic powder. Season well with salt and pepper.",
+   "With wet hands, roll into about 20 balls, 1½ inches each. Bake about 20 minutes, until the centers reach 165°F.",
+   "Dissolve the arrowroot in 2 tbsp warm water.",
+   "Stir teriyaki sauce and pineapple juice in a skillet on medium, add the arrowroot, bring to a simmer, then cook on low about 10 minutes until silky.",
+   "Toss the meatballs in the sauce and top with sliced scallions and sesame seeds."
+  ],
+  "tags": [
+   "chicken",
+   "meatballs",
+   "good leftovers"
+  ]
+ }
+}

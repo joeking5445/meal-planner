@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Family meals</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#431538"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Meals"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="/icon-180.png"><link rel="icon" href="/icon-180.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@500;600&display=swap">
+<link rel="stylesheet" href="/styles.css">
+</head><body>
+<header><div class="w"><div class="top"><h1 id="ttl">Select meals</h1><button class="add" data-a="new" id="addb">Add recipe</button></div>
+<input id="q" type="search" placeholder="Search meals or ingredients" aria-label="Search meals or ingredients"></div></header>
+<main class="w">
+<section id="meals"><div class="tags" id="tags"></div><div class="hint"><span class="soft" id="cnt"></span><button class="txt" data-a="ideas">Stuck? Get ideas</button></div><p id="state" role="status">Loading your recipes…</p><div id="grid"></div></section>
+<section id="list" hidden><h2>Meals this week</h2><div id="wk"></div>
+<h2>Shopping list</h2><p class="soft" id="left"></p>
+<form class="row" id="xf"><input id="xi" placeholder="Add anything else, like 2 gal milk" aria-label="Add another item"><button class="go">Add</button></form>
+<div id="lc"></div>
+<div class="rem"><b>Apple Reminders</b><p class="soft" id="sn">Adds each unchecked item to your Reminders list, one by one.</p><div class="row"><a class="go" id="sr2" href="#list">Send to Reminders</a></div><details id="how"><summary>First time on this iPhone? Set up the shortcut</summary><p>If someone has already sent you the shortcut link, open it, tap Add Shortcut, and you’re done. To make it:</p><ol style="padding-inline-start:22px;margin:8px 0"><li>Open the Shortcuts app, tap +, and name the shortcut <b>Add Groceries</b>, exactly like that.</li><li>Add <b>Split Text</b>. Set the text to <b>Shortcut Input</b> and split by <b>New Lines</b>.</li><li>Add <b>Repeat with Each</b>. It should use the split text.</li><li>Inside the repeat, add <b>Add New Reminder</b>. Set the reminder to <b>Repeat Item</b> and pick your grocery list.</li><li>Tap Done, come back here and tap Send to Reminders.</li></ol><p>To share it, press and hold the shortcut, tap Share, then Copy iCloud Link.</p></details><div class="row"><button class="alt" data-a="copy" id="cp">Copy unchecked items</button></div></div>
+<div class="row" id="fin"><button class="alt" data-a="finish">Finish this week</button></div><div id="fc" class="rem" hidden><p>Log these meals as cooked today, then clear the meals and shopping list?</p><div class="row"><button class="go" data-a="fin1">Log and clear</button><button class="alt" data-a="fin0">Clear, don’t log</button><button class="alt" data-a="finx">Cancel</button></div></div></section>
+<section id="ideas" hidden><div class="hint" style="padding:14px 0 4px"><p class="soft">Longest since you cooked it comes first.</p><button class="txt" data-a="meals">Back to meals</button></div><div id="ig"></div></section>
+<form method="post" action="/logout" style="margin-top:28px"><button class="txt soft">Log out</button></form>
+</main>
+<nav><div class="w"><button data-a="meals">Select meals</button><button data-a="list">Shopping list<b id="nb">0</b></button></div></nav>
+<dialog id="dlg" aria-label="Meal details"><div id="sh"></div></dialog><div id="toast" role="status" hidden></div>
+<script src="/app.js" type="module"></script>
+</body></html>

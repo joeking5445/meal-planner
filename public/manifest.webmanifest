@@ -1,0 +1,1 @@
+{ "name": "Family meals", "short_name": "Meals", "start_url": "/", "display": "standalone", "background_color": "#431538", "theme_color": "#431538", "icons": [{ "src": "/icon-180.png", "sizes": "180x180", "type": "image/png" }, { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }] }
