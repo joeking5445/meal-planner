@@ -69,6 +69,7 @@ function sheet(){
  const x='<button class="txt" data-a="close">Close</button>';
  if(s.type==='see'){const r=R[s.id];if(!r){S.sheet=null;return sheet()}
   h=`${pic(r,'hero')}<div class="hd"><h2>${E(r.name)}</h2>${x}</div><p class="soft">${E([r.serves&&'Serves '+r.serves,ago(r),r.source].filter(Boolean).join('. '))}</p>${r.note?`<p class="note">${E(r.note)}</p>`:''}<h3>Ingredients</h3><ul style="padding-inline-start:20px">${(r.ings||[]).map(i=>`<li>${E([i.amt,i.name].filter(Boolean).join(' '))}${i.note?`<span class="soft">, ${E(i.note)}</span>`:''}</li>`).join('')}</ul>${(r.steps||[]).length?`<h3>Steps</h3><ol>${r.steps.map(t=>`<li>${E(t)}</li>`).join('')}</ol>`:''}<label style="margin-top:16px">Log a day you cooked it<input type="date" id="cd" max="${today()}"></label><div class="ft"><button class="go" data-a="pick" data-id="${E(s.id)}">${W[s.id]?'Edit ingredients':'Add to week'}</button><button class="alt" data-a="edit" data-id="${E(s.id)}">Edit recipe</button></div>`}
+ if(s.type==='which')h=`<div class="hd"><h2>Which meal?</h2>${x}</div><p class="soft">You said “${E(s.said)}.”</p>${s.ids.filter(id=>R[id]).map(id=>`<div class="wk">${pic(R[id])||'<i></i>'}<b>${E(R[id].name)}</b><button class="go" data-a="pick" data-id="${E(id)}">${W[id]?'Edit':'Choose'}</button></div>`).join('')}<div class="ft"><button class="alt" style="flex:1" data-a="fresh">None of these, add it as a new meal</button></div>`;
  if(s.type==='pick'){const a=s.ings.map((i,n)=>[i,n]),sec=(t,p)=>{const l=a.filter(([i])=>!!i.pantry===p);return l.length?`<h3>${t}</h3>${l.map(([i,n])=>ingRow(i,n,true)).join('')}`:''};
   h=`<div class="hd"><h2>${E(s.name)}</h2>${x}</div><p class="soft">Checked items go on your shopping list. Tap Edit to swap or change one.</p>${sec('To buy',false)}${adder}${sec('Pantry: check any you’re out of',true)}<label class="sv"><input type="checkbox" id="sr"${s.keep?' checked':''}>Save these changes to the recipe too</label><div class="ft"><button class="go" data-a="confirm">${W[s.id]?'Update list':'Confirm ingredients'} (${s.ings.filter(i=>i.on).length})</button></div>`}
  if(s.type==='form'){const r=s.r;
@@ -114,7 +115,7 @@ async function saveRecipe(){
  if(blob)try{photo=(await api('photo',{method:'POST',headers:{'content-type':'image/jpeg'},body:blob})).id}catch(e){toast('The photo didn’t upload: '+(e?.message||''));s.busy='';return sheet()}
  const id=s.id||key(r.name).slice(0,40)+'-'+uid();
  const ok=await save('recipes',id,{...(R[id]||{}),name:r.name.trim(),serves:r.serves,note:r.note,photo,cooked:R[id]?.cooked||[],tags:[...new Set(r.tags.split(',').map(t=>t.trim().toLowerCase()).filter(Boolean))],steps:r.steps.split('\n').map(t=>t.trim()).filter(Boolean),ings:r.ings.filter(i=>i.name.trim()).map(({on,est,...i})=>i)});
- s.busy='';if(!ok)return sheet();blob=null;S.sheet=null;sheet();toast('Recipe saved')}
+ s.busy='';if(!ok)return sheet();blob=null;if(s.plan){A.pick({dataset:{id}});return toast('Recipe saved. Now check what to buy.')}S.sheet=null;sheet();toast('Recipe saved')}
 const form=(id)=>{const r=id?R[id]:{};openSheet({type:'form',id,paste:'',say:'',way:'',r:{name:r.name||'',serves:r.serves||'',tags:(r.tags||[]).join(', '),steps:(r.steps||[]).join('\n'),note:r.note||'',photo:r.photo||'',ings:copy(r.ings||[])}})};
 const finish=log=>{const ops=[];for(const id in W){if(log&&R[id])ops.push({col:'recipes',id,data:{...R[id],cooked:[...new Set([...(R[id].cooked||[]),today()])].slice(-60)}});ops.push({col:'week',id,data:null})}for(const id in C)ops.push({col:'checks',id,data:null});for(const id in X)ops.push({col:'extras',id,data:null});$('fc').hidden=true;S.view='meals';if(ops.length)saveAll(ops);else draw();toast(log?'Logged and cleared':'Cleared')};
 const A={
@@ -127,6 +128,7 @@ const A={
  drop(b){save('week',b.dataset.id,null)},chk(b){const i=items().find(i=>i.k===b.dataset.k);save('checks',i.k,i.done?null:{amt:i.amt})},
  async copy(){const t=plain();try{await navigator.clipboard.writeText(t);toast('Copied')}catch{toast('Copying was blocked here')}},
  finish(){$('fc').hidden=false;$('fc').scrollIntoView({block:'center'})},finx(){$('fc').hidden=true},fin1(){finish(true)},fin0(){finish(false)},
+ fresh(){newMeal(S.sheet.said)},async link(){const u=location.origin+'/#say=';try{await navigator.clipboard.writeText(u);toast('Copied')}catch{toast('Press and hold the address to copy it')}},
  fill:fillMeal,talk,way(b){const s=S.sheet;s.way=s.way===b.dataset.m?'':b.dataset.m;sheet();$('sy')?.focus()},hand(){S.sheet.hand=true;sheet()},
  read:readRecipe,saver:saveRecipe,del(){S.sheet.del=true;sheet()},del0(){S.sheet.del=false;sheet()},del1(){const id=S.sheet.id;S.sheet=null;sheet();save('recipes',id,null);toast('Recipe deleted')}
 };
@@ -137,6 +139,20 @@ document.addEventListener('change',async e=>{const t=e.target;if(t.id==='df'&&t.
 document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='ai'){e.preventDefault();addIng()}});
 $('xf').addEventListener('submit',e=>{e.preventDefault();const v=$('xi').value.trim();if(v){save('extras',uid(),parseLine(v));$('xi').value=''}});
 $('dlg').addEventListener('close',()=>{endRec();S.sheet=null;document.body.append($('toast'))});
+/* "Plan a Meal" from Siri: the shortcut opens /#say=chicken%20parm. Nothing is saved until the person confirms. */
+const FILLER=new Set('a an the and with of for in on to my our some that this thing dish meal recipe please i we im were want wanna make making have having cook cooking do lets let add plan tonight tomorrow week dinner lunch monday tuesday wednesday thursday friday saturday sunday'.split(' '));
+const words=s=>s.toLowerCase().replace(/['’]/g,'').split(/[^a-z0-9]+/).filter(w=>w&&!FILLER.has(w)).map(w=>w.length>3?w.replace(/s$/,''):w);
+const alike=(a,b)=>a===b||Math.min(a.length,b.length)>3&&(a.startsWith(b)||b.startsWith(a));
+const matches=said=>{const q=words(said);if(!q.length)return{all:[],some:[]};const l=names(R).map(id=>{const n=words(R[id].name);return{id,hit:q.filter(w=>n.some(x=>alike(w,x))).length/q.length}}).sort((a,b)=>b.hit-a.hit);
+ return{all:l.filter(m=>m.hit===1).map(m=>m.id),some:l.filter(m=>m.hit>=.5).map(m=>m.id)}};
+const newMeal=said=>{form('');const s=S.sheet;s.say=said;s.plan=true;work(s,'Filling in the recipe…',async()=>{try{await fill(s)}catch(e){s.way='type';throw e}})};
+const heard=()=>{const m=location.hash.match(/^#say=(.*)$/);if(!m||!loaded)return;history.replaceState(null,'','/');
+ let said='';try{said=decodeURIComponent(m[1].replace(/\+/g,' ')).trim().slice(0,500)}catch{}
+ if(!said)return toast('I didn’t catch a meal. Try again.');endRec();
+ const{all,some}=matches(said);if(all.length===1)return A.pick({dataset:{id:all[0]}});
+ if(some.length)return openSheet({type:'which',said,ids:some.slice(0,6)});newMeal(said)};
+window.addEventListener('hashchange',heard);
 /* start, then check for the other phone's changes every few seconds while the app is on screen */
-const check=()=>{if(document.visibilityState==='visible')load().catch(e=>{if(!loaded){$('state').hidden=false;$('state').textContent='Couldn’t load your recipes: '+e.message+'. Trying again…'}})};
+const check=()=>{if(document.visibilityState==='visible')load().then(heard).catch(e=>{if(!loaded){$('state').hidden=false;$('state').textContent='Couldn’t load your recipes: '+e.message+'. Trying again…'}})};
+$('siri').hidden=!APPLE;$('su').textContent=location.origin+'/#say=';
 draw();check();setInterval(check,5000);document.addEventListener('visibilitychange',check);

@@ -10,7 +10,8 @@
 <header><div class="w"><div class="top"><h1 id="ttl">Select meals</h1><button class="add" data-a="new" id="addb">Add recipe</button></div>
 <input id="q" type="search" placeholder="Search meals or ingredients" aria-label="Search meals or ingredients"></div></header>
 <main class="w">
-<section id="meals"><div class="tags" id="tags"></div><div class="hint"><span class="soft" id="cnt"></span><button class="txt" data-a="ideas">Stuck? Get ideas</button></div><p id="state" role="status">Loading your recipes…</p><div id="grid"></div></section>
+<section id="meals"><div class="tags" id="tags"></div><div class="hint"><span class="soft" id="cnt"></span><button class="txt" data-a="ideas">Stuck? Get ideas</button></div><p id="state" role="status">Loading your recipes…</p><div id="grid"></div>
+<details class="rem" id="siri" hidden><summary><b>Plan a meal with Siri</b></summary><p>Say “Hey Siri, Plan a Meal,” then name the meal. This app opens on its ingredients for you to confirm. Set it up once on each iPhone:</p><ol style="padding-inline-start:22px;margin:8px 0"><li>Tap <b>Copy address</b> below.</li><li>In the Shortcuts app, tap +, and name the shortcut <b>Plan a Meal</b>.</li><li>Add <b>Dictate Text</b>.</li><li>Add <b>URL Encode</b>. It should fill in <b>Dictated Text</b>.</li><li>Add <b>Open URLs</b>. Tap <b>URL</b> and paste the address. Right after the = sign, with no space, add <b>URL Encoded Text</b>.</li></ol><p class="soft" id="su" style="overflow-wrap:anywhere"></p><div class="row"><button class="alt" data-a="link">Copy address</button></div></details></section>
 <section id="list" hidden><h2>Meals this week</h2><div id="wk"></div>
 <h2>Shopping list</h2><p class="soft" id="left"></p>
 <form class="row" id="xf"><input id="xi" placeholder="Add anything else, like 2 gal milk" aria-label="Add another item"><button class="go">Add</button></form>
