@@ -8,5 +8,8 @@
   // No database_id: Cloudflare creates the database on the first deploy and keeps it linked.
   "d1_databases": [{ "binding": "DB" }],
   "ai": { "binding": "AI" },
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  // Test copies for pull requests get no database, AI or password, so they stay locked and never touch real data.
+  // Without this, Cloudflare can't build them, because the database has no id until the first real deploy.
+  "previews": {}
 }
