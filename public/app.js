@@ -166,3 +166,5 @@ window.addEventListener('hashchange',heard);
 const check=()=>{if(document.visibilityState==='visible')load().then(heard).catch(e=>{if(!loaded){$('state').hidden=false;$('state').textContent='Couldn’t load your recipes: '+e.message+'. Trying again…'}})};
 $('siri').hidden=$('share').hidden=!APPLE;$('lu').textContent=location.origin+'/#link=';$('su').textContent=location.origin+'/#say=';
 draw();check();setInterval(check,5000);document.addEventListener('visibilitychange',check);
+/* a recipe whose photo file is gone shows no broken image */
+document.addEventListener('error',e=>{if(e.target.tagName==='IMG')e.target.remove()},true);
