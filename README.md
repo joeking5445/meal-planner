@@ -16,6 +16,7 @@ The database is created on the first deploy, and the starter recipes load on the
 | --- | --- |
 | `src/worker.js` | Password check, saved data, photos |
 | `src/ai.js` | Speech to text and filling in recipes (Workers AI). Change `MODEL` to try another model |
+| `src/link.js` | Saving a recipe from a web link |
 | `src/login.js` | Login screen |
 | `src/seed.json` | The first recipes. Only used once, on an empty database |
 | `public/` | The app itself. Colors are at the top of `styles.css` |

@@ -1,6 +1,7 @@
 // Meal planner: login, saved data, photos and AI. The pages themselves live in /public.
 import seed from './seed.json';
 import { loginPage } from './login.js';
+import { readLink } from './link.js';
 import { transcribe, fillMeal, readRecipe } from './ai.js';
 
 const COLS = ['recipes', 'week', 'extras', 'checks'];
@@ -109,6 +110,7 @@ async function api(req, env, url) {
   if (at === 'POST /api/voice') return json({ text: await transcribe(env, await bytes(req, 6e6, 'That recording')) });
   if (at === 'POST /api/fill') { const { said, current } = await body(req, 2e5); return json(await fillMeal(env, String(said || ''), current)); }
   if (at === 'POST /api/read') { const { text, image } = await body(req, 5e6); return json(await readRecipe(env, String(text || ''), image)); }
+  if (at === 'POST /api/link') { const { url: link } = await body(req, 1e4); return json(await readLink(env, String(link || ''), url.hostname)); }
   throw new Oops(404, 'Not found');
 }
 
