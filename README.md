@@ -5,9 +5,31 @@ A small web app for planning the week's dinners. Save recipes, pick what you're 
 > Screenshots coming soon: recipe library, the week's plan, and the shopping list.
 <!-- Add images to docs/ and link them here, for example: ![The week's plan](docs/week.png) -->
 
-## Why I built it
+## The problem
 
-Planning dinners and writing the grocery list was a weekly chore in our house. I wanted one place to keep our recipes, choose the week's meals in a couple of taps, and have the list land in Reminders without retyping it. It's built for real daily use on two phones, not as a demo.
+Every week our household decided what to cook, then someone retyped ingredients from cookbooks and recipe sites into a grocery list. It took too long, recipes lived in too many places, and the list was never sorted the way we walk the store.
+
+## Who it's for
+
+Two busy adults sharing one kitchen and planning from their phones. That shaped everything: it has to work one-handed, in seconds, with no typing if possible.
+
+## Product decisions and tradeoffs
+
+- **One shared password instead of accounts.** Two people share one plan, so accounts would add setup for no value. The cost is no per-person history.
+- **AI drafts, a person confirms.** Voice, photo and link imports all produce a draft to check. Nothing saves until someone confirms it, because a wrong ingredient is worse than a few extra taps.
+- **Structured data first, AI second.** When a recipe site publishes schema.org Recipe data, the app uses it directly. AI only fills in when that's missing, which is faster, cheaper and more accurate.
+- **Send the list to Apple Reminders instead of building a list app.** That's where we already shop from, and it's shared with the household. Meeting people where they are beat building another screen.
+- **Simple sync.** Each phone checks for changes every few seconds while the app is open. Real-time sync would be more complex, and for two people this is good enough.
+- **No framework or build step.** The app stays small, loads fast on a phone, and is easy to change in a few minutes.
+
+## How I know it's working
+
+The week's meals get picked in one sitting, and the list goes to Reminders without retyping. New recipes get saved from a link or a cookbook photo instead of sitting in browser tabs.
+
+## What's next
+
+- Suggest meals from what we haven't cooked in a while, using the cooked-on dates the app already records
+- Real screenshots in this README
 
 ## Features
 
